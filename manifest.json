@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "HIDME - 历史记录清理助手",
+  "version": "1.0.0",
+  "description": "自动清除指定网站的浏览历史记录，不留痕迹地浏览你不想被记录的网站。",
+  "permissions": ["history", "storage", "alarms"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HIDME"
+  }
+}

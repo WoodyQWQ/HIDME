@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>HIDME</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo"></span>
+        <div class="brand-text">
+          <h1>HIDME</h1>
+          <p>指定网站，不留浏览痕迹</p>
+        </div>
+      </div>
+      <label class="switch" title="自动清理总开关">
+        <input id="master" type="checkbox" />
+        <i></i>
+      </label>
+    </header>
+
+    <form id="add-form" class="add">
+      <input id="domain" type="text" placeholder="输入域名，如 example.com" autocomplete="off" spellcheck="false" />
+      <button type="submit">添加</button>
+    </form>
+    <p id="error" class="error" hidden></p>
+
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty">还没有添加网站</p>
+
+    <div class="settings">
+      <label for="interval">清理频率</label>
+      <select id="interval">
+        <option value="1">每 1 分钟</option>
+        <option value="5">每 5 分钟</option>
+        <option value="15">每 15 分钟</option>
+        <option value="30">每 30 分钟</option>
+        <option value="60">每 1 小时</option>
+      </select>
+    </div>
+
+    <button id="clean-all" class="primary" type="button">立即清理全部</button>
+    <p id="status" class="status">正在读取状态…</p>
+    <p class="note">仅清除浏览历史记录，不影响 Cookie、缓存与下载记录。</p>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
